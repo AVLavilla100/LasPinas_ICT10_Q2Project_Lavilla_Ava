@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homeschool Education International Community (HEIC)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            width: 224px;
+        }
+
+        li a {
+            display: block;
+            color: black;
+            padding: 8px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover {
+            background-color: rgba(75, 75, 75, 0.386);
+            color: white;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+/* Create two unequal columns that floats next to each other */
+        .column {
+            float: left;
+        }
+
+        .left {
+            width: 15%;
+            background-color: yellow;
+        }
+
+        .right {
+            width: 85%;
+        }
+
+/* Clear floats after the columns */
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+</style>
+
+</head>
+<body>
+
+    <div class="row">
+
+        <div class="column left">
+            <div style="background-image: url(navbar.jpg); height: 725px;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; width: 224px; background-size: cover; background-position: center;">
+
+
+                <div style="background-image: linear-gradient(to bottom, rgb(117, 117, 117), rgba(128, 128, 128, 0));">
+                    <p style="font-size: 20px; padding: 10px; color: white;"><strong>Homeschool Eduction International Community (HEIC)</strong></p>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="grad.html">GWA Calculator</a></li>
+                        <li><a href="clubs.html">Clubs</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="column right">
+
+
+            <div style="padding: 15px; margin: auto;">
+
+                <div style="background-color: rgb(188, 210, 255); padding: 10px; border-radius: 10px; box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;">
+                    <h1 style="text-align: center; padding-bottom: 0%;">Homeschool Education International Community Clubs</h1>
+                    <h3 style="text-align: center;">Professionals in Education Since 2007</h3>
+                </div>
+
+                <br>
+
+                <div style="background-color: white; width: 700px; margin-left: 300px; 
+                box-shadow: rgba(0,0,0,0.1) 0px 4px 12px;" class="rounded"> 
+
+                    <div style="text-align: center; padding-top: 10px; font-size: 30px;"><p><strong>HEIC Online Clubs</strong></p></div>
+                    
+                    <p style="text-align: center;">Homeschool Education International Community has a number of extracurricular clubs held through online meetings. These clubs induldge in competitions and/or important roles in the school community. Each member will be rewarded a certificate of participation for joining their respective club.</p>
+                    
+                    <div style="padding: 15px; margin-bottom: 0%; padding-bottom: 4px;">
+                        <p style="text-align: center;">Select an online club:</p>
+                        <select class="form-control" style="width: 670px;" id="clubselect">
+                            <option>Home Arts Club</option>
+                            <option>Mathematics Club</option>
+                            <option>Broadcasting Club</option>
+                            <option>Writer's Club</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" 
+                    style="width: 670px; margin-top: 2px; margin-bottom: 5px; margin-left: 15px;"
+                    py-click="generate_info">
+                    See club information
+                    </button>
+                </div>
+
+                <div style="background-color: rgba(174,205,255,0.888); width: 700px; margin-left: 300px; margin-top: 15px; 
+                box-shadow: rgba(0,0,0,0.1) 0px 4px 12px; padding: 10px;" class="rounded" >
+                    <div id="info"></div>
+                </div>
+
+            </div>
+        </div>
+</div>
+
+    <script type="py" src="main2.py"></script>
+
+    
+    
+</body>
+</html>
